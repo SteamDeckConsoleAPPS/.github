@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://avatars.githubusercontent.com/u/363940872?s=240" width="120" alt="Steam Deck Console Apps" />
+<img src="https://avatars.githubusercontent.com/u/363940872?s=240&u=2f3bf08f5c7290d9c6e79bd688ceb9f086659a58&v=4" width="120" alt="Steam Deck Console Apps" />
 
 # Steam Deck Console Apps
 
