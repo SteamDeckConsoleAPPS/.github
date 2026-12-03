@@ -1,37 +1,53 @@
 <div align="center">
 
-<img src="https://avatars.githubusercontent.com/u/363940872?s=240&u=2f3bf08f5c7290d9c6e79bd688ceb9f086659a58&v=4" width="120" alt="Steam Deck Console Apps" />
+<img src="https://avatars.githubusercontent.com/u/363940872?s=240&v=4" width="120" alt="Λογότυπο Steam Deck Console Apps" />
 
-# Steam Deck Console Apps
+# SteamDeckConsoleApps
 
-### Οι εφαρμογές σου, με εμπειρία τηλεόρασης και κονσόλας.
+### Τα πολυμέσα σου. Από τον καναπέ.
 
-Εφαρμογές πολυμέσων για **Steam Deck και Linux**, με χειριστήριο, αφή, ποντίκι και πλοήγηση πλήρους οθόνης.
+Τηλεοπτικές εμπειρίες και χειρισμός κονσόλας για **Steam Deck και Linux**.
 
-[Netflix TV](https://github.com/SteamDeckConsoleAPPS/Netflix-TV-Linux) · [Λήψεις](https://github.com/SteamDeckConsoleAPPS/Netflix-TV-Linux/releases) · [English](README.md)
+**Χειριστήριο · Αφή · Ποντίκι · Πλήρης οθόνη**
+
+[Netflix TV](https://github.com/SteamDeckConsoleAPPS/Netflix-TV-Linux) · [Λήψη Netflix preview](https://github.com/SteamDeckConsoleAPPS/Netflix-TV-Linux/releases) · [English](https://github.com/SteamDeckConsoleAPPS/.github/blob/main/profile/README.md)
 
 </div>
 
 ---
 
-## Οι εφαρμογές μας
+Φτιάχνουμε τηλεοπτικές εμπειρίες για handhelds και Linux desktops: ευανάγνωστες διεπαφές, καθαρή ένδειξη επιλογής και πλοήγηση από τον καναπέ.
 
-Στόχος μας είναι μια άνετη εμπειρία από τον καναπέ: ευανάγνωστες οθόνες, ξεκάθαρη εστίαση και πλοήγηση με χειριστήριο σε φορητές συσκευές και Linux υπολογιστές.
+## Επιβεβαιωμένη αναπαραγωγή
 
-| Εφαρμογή | Κατάσταση |
-| :--- | :--- |
-| **[Netflix TV για Linux](https://github.com/SteamDeckConsoleAPPS/Netflix-TV-Linux)** | Διαθέσιμες δοκιμαστικές εκδόσεις Linux. TV περιβάλλον και αναπαραγωγή, με συνεχή εργασία στη συμβατότητα και την απόδοση. |
-| **Spotify TV** | Σε ανάπτυξη. Ανάλυση της αυθεντικής TV εφαρμογής και ενσωμάτωση αναπαραγωγής στο Linux. |
-| **Disney+ · MagentaTV / COSMOTE TV · Vodafone TV · ERTFLIX · ANT1+** | Επόμενες εφαρμογές. Έχουν διατηρηθεί πακέτα για έρευνα συμβατότητας. |
+Οι παρακάτω δοκιμές είναι συγκεκριμένα ορόσημα, όχι δήλωση ότι λειτουργεί κάθε τίτλος ή συσκευή. **Τα αποτελέσματα desktop και Steam Deck αναφέρονται χωριστά.**
 
-## Ξεκίνα με το Netflix TV
+| Project | Επιβεβαιωμένο αποτέλεσμα | Διαθεσιμότητα |
+| :--- | :--- | :--- |
+| **[Netflix TV για Linux](https://github.com/SteamDeckConsoleAPPS/Netflix-TV-Linux)** | TV UI και αναπαραγωγή βίντεο επιβεβαιώθηκαν σε πραγματικό Steam Deck. Ο Linux player ανάπτυξης διαθέτει επαληθευμένη διαδρομή 1080p. | Δημόσιες [εκδόσεις preview](https://github.com/SteamDeckConsoleAPPS/Netflix-TV-Linux/releases). |
+| **ERTFLIX TV για Linux** | Εικόνα και ήχος στα 1080p σε Linux desktop για τα «Θάλασσες μας Χώρισαν» και «Τζαμάικα». Υλοποιήθηκε αυτόματη διαχείριση των media servers. | Ιδιωτικό source preview. Εκκρεμεί δοκιμή σε πραγματικό Steam Deck. |
+| **[Disney+ TV για Linux](https://github.com/SteamDeckConsoleAPPS/DisneyPlus-TV-Linux)** | Επιβεβαιώθηκαν σύνδεση, κατάλογος και αναπαραγωγή του *Deadpool & Wolverine* με εικόνα και ήχο σε Linux desktop. Μετρήθηκαν έως 720p. | Δημόσιο ερευνητικό repository. Η τρέχουσα εφαρμογή του είναι welcome preview· η λειτουργική ενσωμάτωση αναπαραγωγής δεν έχει ακόμη δημοσιευτεί εκεί. |
 
-Διάλεξε έκδοση από τα [releases](https://github.com/SteamDeckConsoleAPPS/Netflix-TV-Linux/releases) και διάβασε τις σημειώσεις συμβατότητας. Για προβλήματα, άνοιξε [issue](https://github.com/SteamDeckConsoleAPPS/Netflix-TV-Linux/issues) με την έκδοση της εφαρμογής, το λειτουργικό και την κάρτα γραφικών σου.
+**Δεν έχει επιτευχθεί Netflix 4K.** Το HEVC παραμένει πειραματικό. Οι εκδόσεις macOS και Android είναι πειραματικές, χωρίς επαληθευμένη προστατευμένη αναπαραγωγή. Στο Disney+ δεν έχουν επιβεβαιωθεί 1080p ή 4K.
 
-Οι εκδόσεις preview βρίσκονται υπό ανάπτυξη. Οι υλοποιήσεις macOS και Android είναι πειραματικές· το Android device-check APK δεν περιλαμβάνει αναπαραγωγή Netflix. **Το Netflix 4K δεν υποστηρίζεται προς το παρόν.**
+## Υπό ανάπτυξη
 
-## Συμμετοχή
+| Project | Τωρινή πρόοδος | Διαθεσιμότητα |
+| :--- | :--- | :--- |
+| **[Spotify TV](https://github.com/SteamDeckConsoleAPPS/Spotify-TV-Linux)** | Αυθεντικό VIDAA TV UI και preview build. Εκκρεμεί επαλήθευση αναπαραγωγής στην εφαρμογή και πλοήγησης σε Steam Deck. | Δημόσιο repository. |
+| **[YouTube TV](https://github.com/SteamDeckConsoleAPPS/YouTube-TV-Linux)** | Περιήγηση επισκέπτη, αναζήτηση και βασική δοκιμή αναπαραγωγής. Εκκρεμούν ήχος, υψηλότερη ποιότητα και δοκιμή στο Deck. | Δημόσιο repository. |
+| **[Twitch TV](https://github.com/SteamDeckConsoleAPPS/Twitch-TV-Linux)** | Αρχική επισκέπτη και κατάλογος live περιεχομένου. Εκκρεμούν σύνδεση και αναπαραγωγή stream. | Δημόσιο repository. |
+| **[Apple TV](https://github.com/SteamDeckConsoleAPPS/AppleTV-TV-Linux)** | Splash και μερική οθόνη υποδοχής. Εκκρεμούν πρόσβαση λογαριασμού και αναπαραγωγή. | Δημόσιο ερευνητικό repository. |
+| **ANT1+ TV** | Κατάλογος επισκέπτη και πραγματική οθόνη σύνδεσης QR. Δεν έχουν επαληθευτεί ολοκληρωμένη σύνδεση και αναπαραγωγή. | Ιδιωτικό ερευνητικό repository. |
+| **MagentaTV / COSMOTE TV** | Ο κωδικός εγκρίνεται στο κινητό, αλλά η TV εφαρμογή παραμένει στη σύνδεση. Αναπαραγωγή μη επαληθευμένη. | Ιδιωτικό ερευνητικό repository. |
+| **Vodafone TV** | Οθόνη υποδοχής και κενή φόρμα σύνδεσης. Δεν έχουν επαληθευτεί πρόσβαση λογαριασμού και αναπαραγωγή. | Ιδιωτικό ερευνητικό repository. |
 
-Δοκιμές με χειριστήριο και αφή, παρατηρήσεις προσβασιμότητας, μεταφράσεις και αναφορές σφαλμάτων βοηθούν την ανάπτυξη. Κάθε εφαρμογή τεκμηριώνει ξεχωριστά την εγκατάσταση, τους περιορισμούς και την άδειά της.
+Τα ιδιωτικά projects αναφέρονται ονομαστικά, χωρίς συνδέσμους λήψεων που δεν είναι προσβάσιμες. Ενημέρωση κατάστασης: **3 Δεκεμβρίου 2026**.
 
-<sub>Ανεξάρτητα έργα της κοινότητας, χωρίς επίσημη σχέση με τη Valve ή τις υπηρεσίες streaming. Οι λογαριασμοί και οι συνδρομές υπόκεινται στις απαιτήσεις κάθε υπηρεσίας.</sub>
+## Δοκιμή και συμμετοχή
+
+Ξεκίνα από ένα [Netflix TV preview](https://github.com/SteamDeckConsoleAPPS/Netflix-TV-Linux/releases). Για προβλήματα, χρησιμοποίησε το [issue tracker](https://github.com/SteamDeckConsoleAPPS/Netflix-TV-Linux/issues), αναφέροντας build, λειτουργικό, κάρτα γραφικών και τρόπο χειρισμού.
+
+Στη συνέχεια προετοιμάζουμε ελέγχους αναπαραγωγής από καθαρή εγκατάσταση, πακετάρισμα των επαληθευμένων ενσωματώσεων και δοκιμές χειριστηρίου, αφής και desktop σε πραγματικό hardware. Καλοδεχούμενες οι αναπαραγώγιμες αναφορές, οι παρατηρήσεις προσβασιμότητας και οι μεταφράσεις.
+
+<sub>Ανεξάρτητα community projects, χωρίς επίσημη σχέση με τη Valve ή τις υπηρεσίες streaming. Κάθε project καταγράφει τις δικές του οδηγίες, περιορισμούς και άδεια χρήσης.</sub>
