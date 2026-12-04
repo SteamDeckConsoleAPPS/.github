@@ -18,16 +18,16 @@
 
 | Εφαρμογή | Τρέχουσα κατάσταση | Λήψη |
 | :--- | :--- | :--- |
-| **[Netflix TV](https://github.com/SteamDeckConsoleAPPS/Netflix-TV-Linux)** | TV UI, προφίλ, ταινίες και επεισόδια· δοκιμασμένη αναπαραγωγή σε Steam Deck. | Το πακετάρισμα προχωρά | <!-- app:netflix -->
+| **[Netflix TV](https://github.com/SteamDeckConsoleAPPS/Netflix-TV-Linux)** | TV UI, προφίλ, ταινίες και επεισόδια· δοκιμασμένη αναπαραγωγή σε Steam Deck. | [AppImage preview.2](https://github.com/SteamDeckConsoleAPPS/Netflix-TV-Linux/releases/tag/v0.1.0-preview.2) | <!-- app:netflix -->
 | **[Spotify TV](https://github.com/SteamDeckConsoleAPPS/Spotify-TV-Linux)** | Αυθεντική τηλεοπτική διεπαφή VIDAA και ενσωμάτωση μουσικής. | [AppImage previews](https://github.com/SteamDeckConsoleAPPS/Spotify-TV-Linux/releases) | <!-- app:spotify -->
 | **[Disney+ TV](https://github.com/SteamDeckConsoleAPPS/DisneyPlus-TV-Linux)** | Σύνδεση, προφίλ, κατάλογος και βίντεο· μετρημένο έως 720p. | [AppImage preview.2](https://github.com/SteamDeckConsoleAPPS/DisneyPlus-TV-Linux/releases/tag/v0.1.0-preview.2) | <!-- app:disney -->
 | **[ERTFLIX TV](https://github.com/SteamDeckConsoleAPPS/ERTFLIX-TV-Linux)** | Ταινίες και επεισόδια με εικόνα και ήχο· μετρημένο 1080p σε Linux. | [AppImage preview.2](https://github.com/SteamDeckConsoleAPPS/ERTFLIX-TV-Linux/releases/tag/v0.1.0-preview.2) | <!-- app:ertflix -->
 | **[MagentaTV / COSMOTE TV](https://github.com/SteamDeckConsoleAPPS/MagentaTV-TV-Linux)** | Σύνδεση QR, προφίλ, κατάλογος και live τηλεόραση στη λειτουργική τοπική υλοποίηση. | Εκκρεμεί το αυτόνομο πακετάρισμα | <!-- app:magenta -->
 | **[YouTube TV](https://github.com/SteamDeckConsoleAPPS/YouTube-TV-Linux)** | Πλοήγηση Guest, Search και δημόσια βίντεο σε Linux. | [AppImage preview.1](https://github.com/SteamDeckConsoleAPPS/YouTube-TV-Linux/releases/tag/v0.1.0-preview.1) | <!-- app:youtube -->
-| **[Twitch TV](https://github.com/SteamDeckConsoleAPPS/Twitch-TV-Linux)** | Αυθεντική Guest τηλεοπτική διεπαφή και live κατάλογος· οι δοκιμές συσκευών συνεχίζονται. | [Δημοσίευση preview σε εξέλιξη](https://github.com/SteamDeckConsoleAPPS/Twitch-TV-Linux/releases) | <!-- app:twitch -->
+| **[Twitch TV](https://github.com/SteamDeckConsoleAPPS/Twitch-TV-Linux)** | Αυθεντική Guest τηλεοπτική διεπαφή και live κατάλογος· οι δοκιμές συσκευών συνεχίζονται. | [AppImage preview.1](https://github.com/SteamDeckConsoleAPPS/Twitch-TV-Linux/releases/tag/v0.1.0-preview.1) | <!-- app:twitch -->
 | **[ANT1+ TV](https://github.com/SteamDeckConsoleAPPS/ANT1Plus-TV-Linux)** | Κανονική σύνδεση QR και εικόνα/ήχος· μετρημένο 1080p σε Linux. | [Ιδιωτικό AppImage preview](https://github.com/SteamDeckConsoleAPPS/ANT1Plus-TV-Linux/releases) | <!-- app:ant1 -->
 
-Η ένδειξη «λειτουργικό» περιγράφει την τρέχουσα κατάσταση του project, με την κάλυψη δοκιμών να καταγράφεται στο αντίστοιχο repository. Τα αποτελέσματα διαφέρουν ανά τίτλο, λογαριασμό, μορφή αναπαραγωγής και συσκευή. Το Netflix έχει επιτυχημένη δοκιμή αναπαραγωγής σε πραγματικό Steam Deck· τα υπόλοιπα πακεταρισμένα previews χρειάζονται δική τους επιβεβαίωση σε handheld. **Netflix 4K δεν έχει επιτευχθεί· HEVC/UHD, macOS και Android παραμένουν πειραματικές διαδρομές.**
+Η ένδειξη «λειτουργικό» περιγράφει την τρέχουσα κατάσταση του project, με την κάλυψη δοκιμών να καταγράφεται στο αντίστοιχο repository. Τα αποτελέσματα διαφέρουν ανά τίτλο, λογαριασμό, μορφή αναπαραγωγής και συσκευή. Το Netflix έχει προηγούμενη επιτυχημένη δοκιμή αναπαραγωγής σε πραγματικό Steam Deck. Κάθε νέο πακεταρισμένο build, μαζί με το Netflix preview.2, χρειάζεται τη δική του επιβεβαίωση αναπαραγωγής σε handheld. **Netflix 4K δεν έχει επιτευχθεί· HEVC/UHD, macOS και Android παραμένουν πειραματικές διαδρομές.**
 
 ## Σε ανάπτυξη — μη λειτουργική αναπαραγωγή
 

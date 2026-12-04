@@ -18,16 +18,16 @@ Independent Linux apps bringing television interfaces to gaming devices and desk
 
 | App | Current working state | Download |
 | :--- | :--- | :--- |
-| **[Netflix TV](https://github.com/SteamDeckConsoleAPPS/Netflix-TV-Linux)** | TV interface, profiles, films and episodes; playback tested on Steam Deck. | Packaging in progress | <!-- app:netflix -->
+| **[Netflix TV](https://github.com/SteamDeckConsoleAPPS/Netflix-TV-Linux)** | TV interface, profiles, films and episodes; playback tested on Steam Deck. | [AppImage preview.2](https://github.com/SteamDeckConsoleAPPS/Netflix-TV-Linux/releases/tag/v0.1.0-preview.2) | <!-- app:netflix -->
 | **[Spotify TV](https://github.com/SteamDeckConsoleAPPS/Spotify-TV-Linux)** | Original VIDAA television interface and music integration. | [AppImage previews](https://github.com/SteamDeckConsoleAPPS/Spotify-TV-Linux/releases) | <!-- app:spotify -->
 | **[Disney+ TV](https://github.com/SteamDeckConsoleAPPS/DisneyPlus-TV-Linux)** | Sign-in, profiles, catalogue and video; up to 720p measured. | [AppImage preview.2](https://github.com/SteamDeckConsoleAPPS/DisneyPlus-TV-Linux/releases/tag/v0.1.0-preview.2) | <!-- app:disney -->
 | **[ERTFLIX TV](https://github.com/SteamDeckConsoleAPPS/ERTFLIX-TV-Linux)** | Films and episodes with picture and sound; 1080p measured on Linux. | [AppImage preview.2](https://github.com/SteamDeckConsoleAPPS/ERTFLIX-TV-Linux/releases/tag/v0.1.0-preview.2) | <!-- app:ertflix -->
 | **[MagentaTV / COSMOTE TV](https://github.com/SteamDeckConsoleAPPS/MagentaTV-TV-Linux)** | QR linking, profiles, catalogue and live television in the working local integration. | Autonomous packaging pending | <!-- app:magenta -->
 | **[YouTube TV](https://github.com/SteamDeckConsoleAPPS/YouTube-TV-Linux)** | Guest browsing, Search and public-video playback on Linux. | [AppImage preview.1](https://github.com/SteamDeckConsoleAPPS/YouTube-TV-Linux/releases/tag/v0.1.0-preview.1) | <!-- app:youtube -->
-| **[Twitch TV](https://github.com/SteamDeckConsoleAPPS/Twitch-TV-Linux)** | Original guest television interface and live catalogue; device testing ongoing. | [Preview publishing](https://github.com/SteamDeckConsoleAPPS/Twitch-TV-Linux/releases) | <!-- app:twitch -->
+| **[Twitch TV](https://github.com/SteamDeckConsoleAPPS/Twitch-TV-Linux)** | Original guest television interface and live catalogue; device testing ongoing. | [AppImage preview.1](https://github.com/SteamDeckConsoleAPPS/Twitch-TV-Linux/releases/tag/v0.1.0-preview.1) | <!-- app:twitch -->
 | **[ANT1+ TV](https://github.com/SteamDeckConsoleAPPS/ANT1Plus-TV-Linux)** | Normal QR linking and picture/sound; 1080p measured on Linux. | [Private AppImage preview](https://github.com/SteamDeckConsoleAPPS/ANT1Plus-TV-Linux/releases) | <!-- app:ant1 -->
 
-“Working” describes the current project state, with test coverage documented in each repository. Results vary by title, account, playback format and device. Netflix has a successful physical Steam Deck playback test; the other packaged previews still need their own handheld validation. **Netflix 4K is not achieved; HEVC/UHD, macOS and Android remain experimental tracks.**
+“Working” describes the current project state, with test coverage documented in each repository. Results vary by title, account, playback format and device. Netflix has a successful earlier physical Steam Deck playback test. Each newly packaged build, including Netflix preview.2, still needs its own handheld playback validation. **Netflix 4K is not achieved; HEVC/UHD, macOS and Android remain experimental tracks.**
 
 ## In development — playback not working
 
