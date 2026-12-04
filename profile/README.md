@@ -38,7 +38,9 @@ These public repositories document the next applications being brought to Linux.
 | **[SPORTFM TV](https://github.com/SteamDeckConsoleAPPS/SPORTFM-TV-Linux)** | Genuine TV interface and current catalogue; a user confirmed free-content playback without signing in. | Account linking, subscription/protected content, measured quality and Steam Deck packaging. |
 | **[EON TV](https://github.com/SteamDeckConsoleAPPS/EON-TV-Linux)** | Original TV frontend reaches service-provider selection. | Sign-in, catalogue and playback. This remains a separate target from the new Nova TV app. |
 | **[Nova TV](https://github.com/SteamDeckConsoleAPPS/NovaTV-Linux)** | The **new Nova TV Smart TV app** reaches its genuine Greek QR/device-activation screen. | Completed activation, catalogue and playback. Temporary activation codes are kept out of public screenshots. |
-| **[Apple Music TV](https://github.com/SteamDeckConsoleAPPS/AppleMusic-TV-Linux)** | Original startup code renders its splash; the bootstrap reaches drawing/composition initialization. | Complete navigation, sign-in and music playback. |
+| **[Apple Music](https://github.com/SteamDeckConsoleAPPS/AppleMusic-TV-Linux)** | Normal Apple Account sign-in, library access and song audio are **user-confirmed** in the official-web Linux mode. | Original Luna TV interface, AppImage packaging and physical Steam Deck validation remain incomplete. |
+
+**Apple Music has two separate tracks.** The working mode loads the official [music.apple.com](https://music.apple.com/) application in a CastLabs-based Linux host; it is not the original Luna television interface. The original TV track currently reaches only bootstrap, splash and drawing/composition initialization. No AppImage is published yet, physical Steam Deck playback is unverified, and playback quality or lossless audio has not been measured.
 
 The repositories contain the owned Linux hosts, tests and research summaries. Their original provider packages, private application resources and account state are not included. Portable setup remains work in progress.
 
@@ -58,7 +60,7 @@ These two projects are not presented as ready-to-use streaming players.
 | **[Console Apps Store](https://github.com/SteamDeckConsoleAPPS/Console-Apps-Store-Decky)** | Browse the app catalogue, download reviewed AppImage releases, verify size/checksum and launch managed apps from Decky’s Quick Access menu. | **0.1.0-alpha.1 · source available.** Local build and automated installer checks pass. |
 | **[Console Music](https://github.com/SteamDeckConsoleAPPS/Console-Music-Decky)** | Independently install or open Spotify TV, with an optional experimental **Music** entry in Steam’s left main menu. | **0.1.0-alpha.1 · source available.** Local build and automated checks pass. |
 
-Store and Music have separate plugin identities, ZIPs, routes, settings and updates. **Neither requires the other.** Music does not yet provide in-game now-playing controls, MPRIS or audio routing; Apple Music remains research.
+Store and Music have separate plugin identities, ZIPs, routes, settings and updates. **Neither requires the other.** Music does not yet provide in-game now-playing controls, MPRIS or audio routing. Apple Music playback is currently available in its separate official-web Linux host; integration into the Music plugin is still pending.
 
 Neither plugin has been validated in a physical Steam Deck Gaming Mode session or published in Decky’s plugin store. Build instructions produce development ZIPs; there is no published plugin release download to claim yet. The next checks cover controller focus, Gamescope launching and coexistence with other menu plugins.
 
